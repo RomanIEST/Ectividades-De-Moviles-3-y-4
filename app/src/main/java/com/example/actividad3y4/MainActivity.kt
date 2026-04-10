@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.actividad3_4.actividad4.NavegacionApp
 import com.example.actividad3y4.actividad3.NavManagerAct3
 import com.example.actividad3y4.ui.theme.Actividad3y4Theme
 
@@ -20,7 +21,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             Actividad3y4Theme {
-                NavManagerAct3()
+                //NavManagerAct3()
+                NavegacionApp()
                 }
             }
         }
